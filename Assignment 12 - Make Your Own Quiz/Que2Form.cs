@@ -30,7 +30,7 @@ namespace Assignment_12___Make_Your_Own_Quiz
                 //Correct answer check
                 if (radioButton1.Checked)
                 {
-                    ScoreManager.score++;
+                    ScoreManager.score++; 
                 }
 
                 Que3Form q3 = new Que3Form();
