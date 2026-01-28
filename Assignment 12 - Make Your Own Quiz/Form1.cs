@@ -1,0 +1,37 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Assignment_12___Make_Your_Own_Quiz
+{
+    public partial class TitleForm : Form
+    {
+        public TitleForm()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void StartButton_Click(object sender, EventArgs e)
+        {
+            //Reset everything and start timer
+            ScoreManager.ResetAll();
+            ScoreManager.GameTimer.Start();
+
+            //Go to fisrt Question
+            Que1Form q1 = new Que1Form();
+            q1.Show();
+            this.Hide();
+        }
+    }
+}
